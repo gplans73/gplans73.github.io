@@ -1,0 +1,24 @@
+{
+  "versionName": "1.9.185-dev",
+  "versionCode": 217,
+  "releaseChannel": "beta",
+  "packageName": "ca.pacificcoaststreams.app",
+  "apkUrl": "https://github.com/PCTV-CA/PCTV-Downloads/releases/download/v1.9.185-dev/app-standard-family.apk",
+  "sha256": "28541e242103c2f0085ae4efe0597ef7c86a57c562c421cbc1f3a64985df8506",
+  "apks": {
+    "arm64-v8a": {
+      "apkUrl": "https://github.com/PCTV-CA/PCTV-Downloads/releases/download/v1.9.185-dev/app-standard-family.apk",
+      "sha256": "28541e242103c2f0085ae4efe0597ef7c86a57c562c421cbc1f3a64985df8506"
+    },
+    "armeabi-v7a": {
+      "apkUrl": "https://github.com/PCTV-CA/PCTV-Downloads/releases/download/v1.9.185-dev/app-arm32-family.apk",
+      "sha256": "aeafdeda2651a9526591beabdad036c83869aac4493fb331fc913ff8e3b5b342"
+    },
+    "universal": {
+      "apkUrl": "https://github.com/PCTV-CA/PCTV-Downloads/releases/download/v1.9.185-dev/app-standard-family.apk",
+      "sha256": "28541e242103c2f0085ae4efe0597ef7c86a57c562c421cbc1f3a64985df8506"
+    }
+  },
+  "releaseNotes": "Build 217 (1.9.185-dev): Complete Discovery Architecture Modernization (3-level instant category cache, All TV Shows fix, accurate regional streaming platforms, New Series/Seasons/Episodes/Coming Soon, Trailer integration, consistent Movies & TV grids, Skip Intro click fix, and seek/audio stability fixes).",
+  "minimumSupportedVersionCode": 129
+}
